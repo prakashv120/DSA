@@ -1,8 +1,10 @@
 class Solution:
-    def intersection(self, nums1: List[int], nums2: List[int]) -> List[int]:
-        set1=set(nums1)
-        result=set()
+    def intersection(self, nums1: list[int], nums2: list[int]) -> list[int]:
+        set1 = set(nums1)
+        result=[]
         for num in nums2:
-            if num in set1:
-                result.add(num)
-        return list(result)        
+            if num in set1 and num not in result:
+                result.append(num)
+        return result
+        
+        
